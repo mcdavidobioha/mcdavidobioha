@@ -102,7 +102,7 @@
 
 <h2>💼 Experience</h2>
 <ul>
-    <li><strong>Frontend Developer</strong> — Automatedpros, UAE (Remote) · <em>Oct 2025 – Present</em><br>
+    <li><strong>Frontend Developer</strong> — Automatedpros, UAE (Remote) · <em>Oct 2025 – Oct 2026</em><br>
         High-converting Video Sales Letter pages with Next.js, TypeScript and Tailwind CSS, plus a reusable component system for consistent, fast campaign delivery.</li>
     <li><strong>Frontend Engineer</strong> — Metoda, Belgrade, Serbia (Remote) · <em>Apr 2025 – Aug 2025</em><br>
         React domain lookup interface (68% faster queries), LCP improved from 4.2s to 2.1s, and release cycles cut from days to hours with GitHub Actions CI/CD.</li>

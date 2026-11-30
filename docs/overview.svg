@@ -5,8 +5,8 @@
   <text x="32" y="55" fill="#fff" font-size="28" font-weight="700">Selected engineering projects</text>
   
   <rect x="32" y="82" width="243" height="79" rx="12" fill="#182b3c" stroke="#436274"/>
-  <text x="47" y="113" fill="#95f0ce" font-size="18" font-weight="700">Phonebase</text>
-  <text x="47" y="138" fill="#dbe8f0" font-size="13">Mobile device specifications</text>
+  <text x="47" y="113" fill="#95f0ce" font-size="18" font-weight="700">Device Specs</text>
+  <text x="47" y="138" fill="#dbe8f0" font-size="13">React viewer and Node.js API</text>
   <path d="M283 121h20m-5-5 5 5-5 5" stroke="#95f0ce" stroke-width="2" fill="none"/>
   <rect x="314" y="82" width="243" height="79" rx="12" fill="#182b3c" stroke="#436274"/>
   <text x="329" y="113" fill="#95f0ce" font-size="18" font-weight="700">Causal debugging</text>

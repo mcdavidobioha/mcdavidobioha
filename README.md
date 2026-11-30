@@ -84,9 +84,9 @@
 <hr>
 
 <h2>Selected Projects</h2>
-<p><img src="docs/overview.svg" alt="Selected projects: Phonebase, Causal Debugging Agent, and Expirra"></p>
+<p><img src="docs/overview.svg" alt="Selected projects: Device Specs, Causal Debugging Agent, and Expirra"></p>
 <ul>
-    <li><a href="https://github.com/mcdavidobioha/phonebase-device-specs-php">Phonebase</a> — a device-specification project with a legacy PHP viewer and JSON API.</li>
+    <li><a href="https://github.com/mcdavidobioha/device-specs-react-typescript">Device Specs</a> — a React and TypeScript phone finder with a built-in Node.js API, live model search, and shareable spec sheets.</li>
     <li><a href="https://github.com/mcdavidobioha/cross-request-causal-debugging-agent-typescript">Cross-Request Causal Debugging Agent</a> — analyzes chains of HTTP requests and includes saved cases and a scoring harness.</li>
     <li><a href="https://expirra.com">Expirra</a> — a subscription management product built with Next.js and PostgreSQL.</li>
 </ul>

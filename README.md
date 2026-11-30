@@ -83,19 +83,12 @@
 
 <hr>
 
-<h2>🏆 Key Projects</h2>
+<h2>Selected Projects</h2>
+<p><img src="docs/overview.svg" alt="Selected projects: Phonebase, Causal Debugging Agent, and Expirra"></p>
 <ul>
-    <li>
-        <a href="https://expirra.com">Expirra</a> — <em>AI Subscription Intelligence Platform (2026 – Present)</em><br>
-        Next.js · Prisma · PostgreSQL · Azure · LLMs via Groq, OpenRouter and NVIDIA<br>
-        Automatically detects recurring charges from users' inboxes, tracks renewals, splits costs through shared subscription pools, and gives AI-powered savings recommendations. Built end to end as a solo engineer with AI-assisted workflows (Claude Code, Google Antigravity, Gemini).
-    </li>
-    <li>
-        <a href="https://github.com/mcdavidobioha/homely-booking-platform">Homely</a> — <em>Real Estate Platform (Co-Founder)</em><br>
-        Next.js · Tailwind CSS · NestJS · Google Cloud<br>
-        Real estate platform handling 5K+ listings, with a multi-step escrow system and vendor search APIs.
-    </li>
-    <li><a href="https://github.com/mcdavidobioha/keyword-to-pin">Keyword to Pin Pinterest Tool</a>: A tool to aggregate Pinterest keywords for content planning.</li>
+    <li><a href="https://github.com/mcdavidobioha/phonebase-device-specs-react">Phonebase</a> — a device-specification project with a legacy PHP viewer and JSON API.</li>
+    <li><a href="https://github.com/mcdavidobioha/cross-request-causal-debugging-agent-typescript">Cross-Request Causal Debugging Agent</a> — analyzes chains of HTTP requests and includes saved cases and a scoring harness.</li>
+    <li><a href="https://expirra.com">Expirra</a> — a subscription management product built with Next.js and PostgreSQL.</li>
 </ul>
 
 <hr>

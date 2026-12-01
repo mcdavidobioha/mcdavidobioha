@@ -94,6 +94,17 @@
 
 <hr>
 
+<h2>Phonebase Ecosystem</h2>
+<p>One idea across four projects: scrape phone specs, serve them as JSON, browse them in React, and embed them in WordPress.</p>
+<ol>
+    <li><a href="https://github.com/mcdavidobioha/phonebase-device-specs-php">Phonebase PHP Scraper</a> — the original app scrapes live specs from GSMArena and exposes them through a JSON API.</li>
+    <li><a href="https://github.com/mcdavidobioha/phonebase-api-nodejs-typescript">Phonebase API</a> — ports the PHP API to Node.js and TypeScript as a standalone service for manufacturer lists, model search, and full specs.</li>
+    <li><a href="https://github.com/mcdavidobioha/device-specs-react-typescript">Device Specs React Viewer</a> — bundles the Node.js engine so visitors can search for phones and share spec sheets without a separately deployed API.</li>
+    <li><a href="https://github.com/mcdavidobioha/phone-specs-wordpress-plugin-php">Phone Specs WordPress Plugin</a> — adapts the same lookup idea for WordPress, embedding a phone's specs in a post or page via the <code>[psid]</code> shortcode.</li>
+</ol>
+
+<hr>
+
 <h2>💼 Experience</h2>
 <ul>
     <li><strong>Frontend Developer</strong> — Automatedpros, UAE (Remote) · <em>Oct 2025 – Oct 2026</em><br>

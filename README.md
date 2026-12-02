@@ -1,26 +1,81 @@
-<div style="text-align: left; font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+<h1>Hi, I'm Mcdavid Obioha 👋</h1>
 
-<h1>Hi there, I'm Mcdavid Obioha! 👋</h1>
-
-<h3>Full-Stack Engineer · React, Next.js, Node.js/NestJS · AI-Powered Products</h3>
+<h3>Full-Stack Engineer · React, Next.js, Node.js/NestJS · AI-powered products</h3>
 
 <p>
-    📍 Abuja, Nigeria (open to remote) · 🌐 <a href="https://mcdavidobioha.online">mcdavidobioha.online</a> · ✉️ <a href="mailto:mcdavidobioha@gmail.com">mcdavidobioha@gmail.com</a>
+    📍 Abuja, Nigeria (open to remote) · 🌐 <a href="https://mcdavidobioha.online">mcdavidobioha.online</a> · 💼 <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a> · ✍️ <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> · <a href="https://dev.to/mcdavidobioha">DEV</a>
 </p>
 
-<h2>🌟 About Me</h2>
 <p>
-    I am a <strong>Full-Stack Engineer</strong> with 5+ years of experience shipping fast, scalable web products for startups and international teams across Africa, Europe, the Middle East and Asia. I work across <strong>React</strong>, <strong>Next.js</strong> and <strong>TypeScript</strong> on the frontend and <strong>Node.js</strong>, <strong>NestJS</strong>, REST APIs and <strong>AWS</strong> on the backend, with CI/CD via GitHub Actions.
+    I'm a full-stack engineer with 5+ years of experience shipping fast, scalable web products for startups and international teams across Africa, Europe, the Middle East and Asia. I work in <strong>React</strong>, <strong>Next.js</strong> and <strong>TypeScript</strong> on the frontend and <strong>Node.js</strong>, <strong>NestJS</strong>, REST APIs and <strong>AWS</strong> on the backend, with CI/CD on GitHub Actions. Right now I'm building <strong>AI-powered applications</strong> with LLM APIs, retrieval-augmented generation (RAG) and agent workflows, and publishing small open-source tools along the way.
 </p>
-<p>
-    I've cut load times by up to 64%, shortened release cycles from days to hours, and led teams as a co-founder. I'm now building <strong>AI-powered applications</strong> with LLM APIs, retrieval-augmented generation (RAG) and agent workflows, combining product-quality UX with reliable backend architecture.
-</p>
+
+<ul>
+    <li>Cut load times by up to 64% and query response time by 68%.</li>
+    <li>Shortened release cycles from days to hours with automated CI/CD.</li>
+    <li>Co-founded and led engineering for a real estate platform with 5K+ listings.</li>
+    <li>Took an AI subscription-intelligence platform from idea to pre-launch as a solo engineer.</li>
+</ul>
 
 <hr>
 
-<h2>🛠️ Technologies & Tools</h2>
+<h2>Open source</h2>
+<p>I build small, dependency-free tools that other developers can drop into production, and I maintain them in the open: protected <code>main</code>, reviewed pull requests, automated tests and releases.</p>
 
-<h3>Frontend:</h3>
+<h3><a href="https://github.com/mcdavidobioha/whatsapp-chat-widget-react-typescript">whatsapp-chat-widget-react</a></h3>
+<p>
+    An accessible contact widget for React 18/19 and plain HTML. A short form becomes a ready-to-send WhatsApp message: no backend, no API key, no runtime dependencies. Optional live chat, bring-your-own-AI message polish and routing, lead webhooks and UTM attribution. TypeScript, axe-tested, published to npm with provenance.
+</p>
+<p>
+    <a href="https://www.npmjs.com/package/whatsapp-chat-widget-react"><img src="https://img.shields.io/npm/v/whatsapp-chat-widget-react?style=flat-square" alt="npm version"></a>
+    <a href="https://www.npmjs.com/package/whatsapp-chat-widget-react"><img src="https://img.shields.io/npm/dw/whatsapp-chat-widget-react?style=flat-square" alt="npm weekly downloads"></a>
+</p>
+<p>
+    <a href="https://mcdavidobioha.github.io/whatsapp-chat-widget-react-typescript/">Live playground</a> · <a href="https://github.com/mcdavidobioha/whatsapp-chat-widget-react-typescript/wiki">Docs</a> · <a href="https://www.npmjs.com/package/whatsapp-chat-widget-react">npm</a>
+</p>
+
+<h3><a href="https://github.com/mcdavidobioha/kera">Kera</a></h3>
+<p>
+    A local-first HTTP proxy and webhook inspector that lets AI coding assistants capture, inspect and replay requests over MCP. On npm as <a href="https://www.npmjs.com/package/kera-mcp">kera-mcp</a>.
+</p>
+
+<p>Issues and pull requests are welcome. Each repository has contributor rules in <code>AGENTS.md</code>.</p>
+
+<hr>
+
+<h2>More projects</h2>
+<p><img src="docs/overview.svg" alt="Selected projects: Kera, Device Specs, Cross-Request Causal Debugging Agent, and Expirra"></p>
+<ul>
+    <li><a href="https://expirra.com">Expirra</a>: a subscription management product built with Next.js and PostgreSQL.</li>
+    <li><a href="https://github.com/mcdavidobioha/cross-request-causal-debugging-agent-typescript">Cross-Request Causal Debugging Agent</a>: analyzes chains of HTTP requests, with saved cases and a scoring harness.</li>
+    <li><a href="https://github.com/mcdavidobioha/device-specs-react-typescript">Device Specs</a>: a React and TypeScript phone finder with a built-in Node.js API, live model search and shareable spec sheets.</li>
+</ul>
+
+<details>
+<summary><strong>Phonebase ecosystem</strong>: one idea across four projects</summary>
+<p>Scrape phone specs, serve them as JSON, browse them in React, and embed them in WordPress.</p>
+<ol>
+    <li><a href="https://github.com/mcdavidobioha/phonebase-device-specs-php">Phonebase PHP Scraper</a>: the original app scrapes live specs from GSMArena and exposes them through a JSON API.</li>
+    <li><a href="https://github.com/mcdavidobioha/phonebase-api-nodejs-typescript">Phonebase API</a>: ports the PHP API to Node.js and TypeScript as a standalone service for manufacturer lists, model search and full specs.</li>
+    <li><a href="https://github.com/mcdavidobioha/device-specs-react-typescript">Device Specs React Viewer</a>: bundles the Node.js engine so visitors can search for phones and share spec sheets without a separately deployed API.</li>
+    <li><a href="https://github.com/mcdavidobioha/phone-specs-wordpress-plugin-php">Phone Specs WordPress Plugin</a>: embeds a phone's specs in a post or page through the <code>[psid]</code> shortcode.</li>
+</ol>
+</details>
+
+<hr>
+
+<h2>Writing</h2>
+<p>I write about what I build, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> and <a href="https://dev.to/mcdavidobioha">DEV</a>.</p>
+<ul>
+    <li><a href="https://mcdavidobioha.hashnode.dev/building-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html">Zero-Dependency WhatsApp Chat Widget for React &amp; Plain HTML</a> (Hashnode)</li>
+    <li><a href="https://dev.to/mcdavidobioha/i-built-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html-with-optional-byo-ai-2b7j">I built a zero-dependency, form-first WhatsApp widget for React &amp; plain HTML</a> (DEV)</li>
+</ul>
+
+<hr>
+
+<h2>Tech stack</h2>
+
+<h4>Frontend</h4>
 <p>
     <img src="https://img.shields.io/badge/-React.js-61DAFB?logo=react&logoColor=white&style=for-the-badge" alt="React.js">
     <img src="https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white&style=for-the-badge" alt="Next.js">
@@ -34,7 +89,7 @@
     <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge" alt="CSS3">
 </p>
 
-<h3>Backend:</h3>
+<h4>Backend</h4>
 <p>
     <img src="https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge" alt="Node.js">
     <img src="https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs&logoColor=white&style=for-the-badge" alt="NestJS">
@@ -46,7 +101,7 @@
     <img src="https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white&style=for-the-badge" alt="PHP">
 </p>
 
-<h3>AI & LLMs:</h3>
+<h4>AI & LLMs</h4>
 <p>
     <img src="https://img.shields.io/badge/-Groq-F55036?style=for-the-badge" alt="Groq">
     <img src="https://img.shields.io/badge/-OpenRouter-6566F1?style=for-the-badge" alt="OpenRouter">
@@ -56,7 +111,7 @@
     <img src="https://img.shields.io/badge/-Google_Antigravity-4285F4?logo=google&logoColor=white&style=for-the-badge" alt="Google Antigravity">
 </p>
 
-<h3>Cloud & DevOps:</h3>
+<h4>Cloud & DevOps</h4>
 <p>
     <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white&style=for-the-badge" alt="AWS">
     <img src="https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white&style=for-the-badge" alt="Azure">
@@ -67,7 +122,7 @@
     <img src="https://img.shields.io/badge/-Vercel-000000?logo=vercel&logoColor=white&style=for-the-badge" alt="Vercel">
 </p>
 
-<h3>Testing:</h3>
+<h4>Testing</h4>
 <p>
     <img src="https://img.shields.io/badge/-Jest-C21325?logo=jest&logoColor=white&style=for-the-badge" alt="Jest">
     <img src="https://img.shields.io/badge/-Testing_Library-E33332?logo=testinglibrary&logoColor=white&style=for-the-badge" alt="React Testing Library">
@@ -75,7 +130,7 @@
     <img src="https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white&style=for-the-badge" alt="Postman">
 </p>
 
-<h3>Content Management:</h3>
+<h4>CMS</h4>
 <p>
     <img src="https://img.shields.io/badge/-WordPress-21759B?logo=wordpress&logoColor=white&style=for-the-badge" alt="WordPress">
     <img src="https://img.shields.io/badge/-WooCommerce-96588A?logo=woocommerce&logoColor=white&style=for-the-badge" alt="WooCommerce">
@@ -83,105 +138,34 @@
 
 <hr>
 
-<h2>Selected Projects</h2>
-<p><img src="docs/overview.svg" alt="Selected projects: Kera, Device Specs, Cross-Request Causal Debugging Agent, and Expirra"></p>
+<h2>Experience</h2>
 <ul>
-    <li><a href="https://github.com/mcdavidobioha/kera">Kera</a> — a local-first HTTP proxy and webhook inspector that lets AI coding assistants capture, inspect, and replay requests over MCP. Available on npm as <a href="https://www.npmjs.com/package/kera-mcp">kera-mcp</a>.</li>
-    <li><a href="https://github.com/mcdavidobioha/device-specs-react-typescript">Device Specs</a> — a React and TypeScript phone finder with a built-in Node.js API, live model search, and shareable spec sheets.</li>
-    <li><a href="https://github.com/mcdavidobioha/cross-request-causal-debugging-agent-typescript">Cross-Request Causal Debugging Agent</a> — analyzes chains of HTTP requests and includes saved cases and a scoring harness.</li>
-    <li><a href="https://expirra.com">Expirra</a> — a subscription management product built with Next.js and PostgreSQL.</li>
-</ul>
-
-<hr>
-
-<h2>Open Source</h2>
-<p>I build small, dependency-free tools that other developers can drop into production, and I maintain them in the open: reviewed pull requests, automated releases and tests.</p>
-<ul>
-    <li><a href="https://github.com/mcdavidobioha/whatsapp-chat-widget-react-typescript"><strong>whatsapp-chat-widget-react</strong></a> — an accessible contact widget for React 18/19 and plain HTML that turns a short form into a ready-to-send WhatsApp message. No backend, no API key, no runtime dependencies. Optional live chat, bring-your-own-AI message polish and routing, lead webhooks and UTM attribution. TypeScript, axe-tested, published to npm with provenance. <a href="https://www.npmjs.com/package/whatsapp-chat-widget-react">npm</a> · <a href="https://mcdavidobioha.github.io/whatsapp-chat-widget-react-typescript/">Live playground</a> · <a href="https://github.com/mcdavidobioha/whatsapp-chat-widget-react-typescript/wiki">Docs</a></li>
-    <li><a href="https://github.com/mcdavidobioha/kera"><strong>Kera</strong></a> — a local-first HTTP proxy and webhook inspector for AI coding assistants over MCP. <a href="https://www.npmjs.com/package/kera-mcp">kera-mcp on npm</a></li>
-</ul>
-<p>Issues and pull requests are welcome on both. Each repository has contributor rules in <code>AGENTS.md</code>.</p>
-
-<hr>
-
-<h2>Writing</h2>
-<p>I write about what I build, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> and <a href="https://dev.to/mcdavidobioha">DEV</a>.</p>
-<ul>
-    <li><a href="https://mcdavidobioha.hashnode.dev/building-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html">Zero-Dependency WhatsApp Chat Widget for React &amp; Plain HTML</a> — how the widget works and why it is form-first.</li>
-    <li><a href="https://dev.to/mcdavidobioha/i-built-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html-with-optional-byo-ai-2b7j">I built a zero-dependency, form-first WhatsApp widget for React &amp; plain HTML</a> — the same story on DEV, with the optional BYO-AI, live chat and lead capture.</li>
-</ul>
-
-<hr>
-
-<h2>Phonebase Ecosystem</h2>
-<p>One idea across four projects: scrape phone specs, serve them as JSON, browse them in React, and embed them in WordPress.</p>
-<ol>
-    <li><a href="https://github.com/mcdavidobioha/phonebase-device-specs-php">Phonebase PHP Scraper</a> — the original app scrapes live specs from GSMArena and exposes them through a JSON API.</li>
-    <li><a href="https://github.com/mcdavidobioha/phonebase-api-nodejs-typescript">Phonebase API</a> — ports the PHP API to Node.js and TypeScript as a standalone service for manufacturer lists, model search, and full specs.</li>
-    <li><a href="https://github.com/mcdavidobioha/device-specs-react-typescript">Device Specs React Viewer</a> — bundles the Node.js engine so visitors can search for phones and share spec sheets without a separately deployed API.</li>
-    <li><a href="https://github.com/mcdavidobioha/phone-specs-wordpress-plugin-php">Phone Specs WordPress Plugin</a> — adapts the same lookup idea for WordPress, embedding a phone's specs in a post or page via the <code>[psid]</code> shortcode.</li>
-</ol>
-
-<hr>
-
-<h2>💼 Experience</h2>
-<ul>
-    <li><strong>Frontend Developer</strong> — Automatedpros, UAE (Remote) · <em>Oct 2025 – Oct 2026</em><br>
+    <li><strong>Frontend Developer</strong>, Automatedpros, UAE (Remote) · <em>Oct 2025 – Oct 2026</em><br>
         High-converting Video Sales Letter pages with Next.js, TypeScript and Tailwind CSS, plus a reusable component system for consistent, fast campaign delivery.</li>
-    <li><strong>Frontend Engineer</strong> — Metoda, Belgrade, Serbia (Remote) · <em>Apr 2025 – Aug 2025</em><br>
+    <li><strong>Frontend Engineer</strong>, Metoda, Belgrade, Serbia (Remote) · <em>Apr 2025 – Aug 2025</em><br>
         React domain lookup interface (68% faster queries), LCP improved from 4.2s to 2.1s, and release cycles cut from days to hours with GitHub Actions CI/CD.</li>
-    <li><strong>Frontend Developer (Contract)</strong> — HIS IT Solution Limited, Hong Kong SAR (Remote) · <em>Mar 2024 – Jul 2025</em><br>
+    <li><strong>Frontend Developer (Contract)</strong>, HIS IT Solution Limited, Hong Kong SAR (Remote) · <em>Mar 2024 – Jul 2025</em><br>
         WooCommerce storefronts driving 18% B2B order growth, multilingual forums for 3K+ monthly users, and load times cut from 5.3s to 1.9s.</li>
-    <li><strong>Co-Founder & Lead Full-Stack Engineer</strong> — Homely, Lagos, Nigeria · <em>Jun 2023 – May 2025</em><br>
+    <li><strong>Co-Founder &amp; Lead Full-Stack Engineer</strong>, Homely, Lagos, Nigeria · <em>Jun 2023 – May 2025</em><br>
         Architected the Next.js frontend and NestJS backend, set up Agile processes and mentored junior engineers.</li>
-    <li><strong>Frontend & WordPress Developer</strong> — Yoodule Limited, Nigeria · <em>Aug 2022 – Dec 2024</em><br>
+    <li><strong>Frontend &amp; WordPress Developer</strong>, Yoodule Limited, Nigeria · <em>Aug 2022 – Dec 2024</em><br>
         10+ WordPress plugins with 500+ active installs, legacy jQuery migrated to React + TypeScript, and 85%+ test coverage with Jest and React Testing Library.</li>
 </ul>
 
 <hr>
 
-<h2>📈 Career Highlights</h2>
+<h2>Education &amp; certificates</h2>
+<ul>
+    <li>B.Sc. Computer Science, National Open University of Nigeria</li>
+    <li>Diploma, Computer Software Engineering, ICCN-ITM Polytechnic</li>
+    <li>Node.js Certification, Simplilearn SkillUp (Oct 2022)</li>
+    <li>Project Management Certification, Alison (Nov 2022)</li>
+</ul>
+
+<hr>
+
+<h2>Let's work together</h2>
+<p>I'm open to remote roles and to collaborating on products, especially AI-powered ones. The best way to reach me is on <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a>.</p>
 <p>
-    - Cut load times by up to 64% and improved query response time by 68%.<br>
-    - Shortened release cycles from days to hours by automating CI/CD with GitHub Actions.<br>
-    - Co-founded and led engineering for a real estate platform with 5K+ listings.<br>
-    - Shipped an AI subscription intelligence platform from idea to pre-launch as a solo engineer.
+    <a href="https://mcdavidobioha.online">Portfolio</a> · <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a> · <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> · <a href="https://dev.to/mcdavidobioha">DEV</a> · <a href="https://github.com/mcdavidobioha">GitHub</a>
 </p>
-
-<hr>
-
-<h2>🎓 Education & Certificates</h2>
-<p>
-    - B.Sc. Computer Science — National Open University of Nigeria<br>
-    - Diploma, Computer Software Engineering — ICCN-ITM Polytechnic<br>
-    - Node.js Certification — Simplilearn SkillUp (Oct 2022)<br>
-    - Project Management Certification — Alison (Nov 2022)
-</p>
-
-<hr>
-
-<h2>💬 Let's Connect!</h2>
-<p>
-    - <a href="https://mcdavidobioha.online">Portfolio</a><br>
-    - <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a><br>
-    - <a href="mailto:mcdavidobioha@gmail.com">Email</a><br>
-    - <a href="https://github.com/mcdavidobioha">GitHub</a><br>
-    - <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a><br>
-    - <a href="https://dev.to/mcdavidobioha">DEV Community</a>
-</p>
-
-<hr>
-
-<h2>🤝 Open to Collaborations</h2>
-<p>I am open to remote roles and to collaborating on innovative products, especially AI-powered ones. Feel free to reach out if you'd like to work together!</p>
-
-<hr>
-
-<h2>🚀 Fun Fact</h2>
-<p>I follow a "terminate and reinvest" strategy, taking profits incrementally to fuel my passion for growth and innovation.</p>
-
-<hr>
-
-<blockquote>"The best way to predict the future is to create it." – Peter Drucker</blockquote>
-
-</div>

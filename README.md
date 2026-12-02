@@ -108,6 +108,7 @@
 <p>I write about what I build, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> and <a href="https://dev.to/mcdavidobioha">DEV</a>.</p>
 <ul>
     <li><a href="https://mcdavidobioha.hashnode.dev/building-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html">Zero-Dependency WhatsApp Chat Widget for React &amp; Plain HTML</a> — how the widget works and why it is form-first.</li>
+    <li><a href="https://dev.to/mcdavidobioha/i-built-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html-with-optional-byo-ai-2b7j">I built a zero-dependency, form-first WhatsApp widget for React &amp; plain HTML</a> — the same story on DEV, with the optional BYO-AI, live chat and lead capture.</li>
 </ul>
 
 <hr>

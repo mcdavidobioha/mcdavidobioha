@@ -94,6 +94,24 @@
 
 <hr>
 
+<h2>Open Source</h2>
+<p>I build small, dependency-free tools that other developers can drop into production, and I maintain them in the open: reviewed pull requests, automated releases and tests.</p>
+<ul>
+    <li><a href="https://github.com/mcdavidobioha/whatsapp-chat-widget-react-typescript"><strong>whatsapp-chat-widget-react</strong></a> — an accessible contact widget for React 18/19 and plain HTML that turns a short form into a ready-to-send WhatsApp message. No backend, no API key, no runtime dependencies. Optional live chat, bring-your-own-AI message polish and routing, lead webhooks and UTM attribution. TypeScript, axe-tested, published to npm with provenance. <a href="https://www.npmjs.com/package/whatsapp-chat-widget-react">npm</a> · <a href="https://mcdavidobioha.github.io/whatsapp-chat-widget-react-typescript/">Live playground</a> · <a href="https://github.com/mcdavidobioha/whatsapp-chat-widget-react-typescript/wiki">Docs</a></li>
+    <li><a href="https://github.com/mcdavidobioha/kera"><strong>Kera</strong></a> — a local-first HTTP proxy and webhook inspector for AI coding assistants over MCP. <a href="https://www.npmjs.com/package/kera-mcp">kera-mcp on npm</a></li>
+</ul>
+<p>Issues and pull requests are welcome on both. Each repository has contributor rules in <code>AGENTS.md</code>.</p>
+
+<hr>
+
+<h2>Writing</h2>
+<p>I write about what I build, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a>.</p>
+<ul>
+    <li><a href="https://mcdavidobioha.hashnode.dev/building-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html">Zero-Dependency WhatsApp Chat Widget for React &amp; Plain HTML</a> — how the widget works and why it is form-first.</li>
+</ul>
+
+<hr>
+
 <h2>Phonebase Ecosystem</h2>
 <p>One idea across four projects: scrape phone specs, serve them as JSON, browse them in React, and embed them in WordPress.</p>
 <ol>
@@ -146,7 +164,8 @@
     - <a href="https://mcdavidobioha.online">Portfolio</a><br>
     - <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a><br>
     - <a href="mailto:mcdavidobioha@gmail.com">Email</a><br>
-    - <a href="https://github.com/mcdavidobioha">GitHub</a>
+    - <a href="https://github.com/mcdavidobioha">GitHub</a><br>
+    - <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a>
 </p>
 
 <hr>

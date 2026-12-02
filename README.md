@@ -105,7 +105,7 @@
 <hr>
 
 <h2>Writing</h2>
-<p>I write about what I build, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a>.</p>
+<p>I write about what I build, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> and <a href="https://dev.to/mcdavidobioha">DEV</a>.</p>
 <ul>
     <li><a href="https://mcdavidobioha.hashnode.dev/building-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html">Zero-Dependency WhatsApp Chat Widget for React &amp; Plain HTML</a> — how the widget works and why it is form-first.</li>
 </ul>
@@ -165,7 +165,8 @@
     - <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a><br>
     - <a href="mailto:mcdavidobioha@gmail.com">Email</a><br>
     - <a href="https://github.com/mcdavidobioha">GitHub</a><br>
-    - <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a>
+    - <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a><br>
+    - <a href="https://dev.to/mcdavidobioha">DEV Community</a>
 </p>
 
 <hr>

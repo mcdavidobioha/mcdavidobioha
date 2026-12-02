@@ -7,7 +7,7 @@
 </p>
 
 <p>
-    I'm a full-stack engineer with 5+ years of experience shipping fast, scalable web products for startups and international teams across Africa, Europe, the Middle East and Asia. I work in <strong>React</strong>, <strong>Next.js</strong> and <strong>TypeScript</strong> on the frontend and <strong>Node.js</strong>, <strong>NestJS</strong>, REST APIs and <strong>AWS</strong> on the backend, with CI/CD on GitHub Actions. Right now I'm building <strong>AI-powered applications</strong> with LLM APIs, retrieval-augmented generation (RAG) and agent workflows, and publishing small open-source tools along the way.
+    I'm a full-stack engineer with 5+ years of experience shipping fast, scalable web products for startups and international teams across Africa, Europe, the Middle East and Asia. I work in <strong>React</strong>, <strong>Next.js</strong> and <strong>TypeScript</strong> on the frontend and <strong>Node.js</strong>, <strong>NestJS</strong>, REST APIs and <strong>AWS</strong> on the backend, with CI/CD on GitHub Actions. Right now I'm building <strong>AI-powered applications</strong> with LLM APIs, retrieval-augmented generation (RAG) and agent workflows, and contributing to, building and writing about open-source tools and open-weight AI models.
 </p>
 
 <ul>
@@ -65,7 +65,7 @@
 <hr>
 
 <h2>Writing</h2>
-<p>I write about what I build, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> and <a href="https://dev.to/mcdavidobioha">DEV</a>.</p>
+<p>I write about open-source tools and open-weight AI models, on <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> and <a href="https://dev.to/mcdavidobioha">DEV</a>. Series: <strong>Open-Weight Agents in Practice</strong>.</p>
 <ul>
     <li><a href="https://mcdavidobioha.hashnode.dev/building-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html">Zero-Dependency WhatsApp Chat Widget for React &amp; Plain HTML</a> (Hashnode)</li>
     <li><a href="https://dev.to/mcdavidobioha/i-built-a-zero-dependency-form-first-whatsapp-widget-for-react-plain-html-with-optional-byo-ai-2b7j">I built a zero-dependency, form-first WhatsApp widget for React &amp; plain HTML</a> (DEV)</li>

@@ -3,7 +3,7 @@
 <h3>Full-Stack Engineer · React, Next.js, Node.js/NestJS · AI-powered products</h3>
 
 <p>
-    📍 Abuja, Nigeria (open to remote) · 🌐 <a href="https://mcdavidobioha.online">mcdavidobioha.online</a> · 💼 <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a> · ✍️ <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> · <a href="https://dev.to/mcdavidobioha">DEV</a>
+ 🌐 <a href="https://mcdavidobioha.online">mcdavidobioha.online</a> · 💼 <a href="https://www.linkedin.com/in/mcdavidobioha">LinkedIn</a> · ✍️ <a href="https://mcdavidobioha.hashnode.dev/">Hashnode</a> · <a href="https://dev.to/mcdavidobioha">DEV</a>
 </p>
 
 <p>
